@@ -54,7 +54,7 @@ Clone or download this repository.
 Open the .pbix file using Microsoft Power BI Desktop.
 If prompted, connect the dataset.
 Explore the interactive dashboard.
-
+<img width="926" height="516" alt="Screenshot 2026-12-02 100250" src="https://github.com/user-attachments/assets/82c1b323-fc51-40de-8993-cb02ea3ae0ac" />
 
 👨‍💻 Author
 Anuradha Ambewadkar
